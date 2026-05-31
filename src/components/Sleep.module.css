@@ -1,0 +1,211 @@
+.stats {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statNum {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent2);
+}
+
+.statLabel {
+  font-size: 13px;
+  color: var(--text2);
+}
+
+.form {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.formTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.timeRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.timeLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text2);
+}
+
+.timeInput {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: var(--text);
+  outline: none;
+  font-size: 18px;
+  font-weight: 600;
+  transition: border-color 0.15s;
+  width: 130px;
+}
+
+.timeInput:focus { border-color: var(--accent2); }
+
+.arrow {
+  color: var(--text2);
+  font-size: 20px;
+  padding-bottom: 10px;
+}
+
+.duration {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent2);
+  padding-bottom: 8px;
+}
+
+.qualityRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.qualityLabel {
+  font-size: 14px;
+  color: var(--text2);
+}
+
+.qualityBtn {
+  font-size: 24px;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--surface2);
+  border: 1px solid transparent;
+  transition: all 0.1s;
+  opacity: 0.5;
+}
+
+.qualityBtn:hover { opacity: 0.8; }
+.qualityActive { border-color: var(--accent2) !important; opacity: 1 !important; background: var(--bg) !important; }
+
+.noteInput {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: var(--text);
+  outline: none;
+  margin-bottom: 14px;
+  transition: border-color 0.15s;
+}
+
+.noteInput:focus { border-color: var(--accent2); }
+
+.saveBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--accent2);
+  color: #0f1a18;
+  font-weight: 600;
+  font-size: 15px;
+  transition: opacity 0.15s;
+}
+
+.saveBtn:hover { opacity: 0.85; }
+
+.histTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text2);
+  margin-bottom: 12px;
+}
+
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.entry {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.entryTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.entryDate {
+  font-size: 13px;
+  color: var(--text2);
+  min-width: 80px;
+}
+
+.entryHours {
+  font-weight: 700;
+  color: var(--accent2);
+  font-size: 16px;
+}
+
+.entryQuality { font-size: 18px; }
+
+.entryTime {
+  font-size: 13px;
+  color: var(--text2);
+  flex: 1;
+}
+
+.entryNote {
+  font-size: 13px;
+  color: var(--text2);
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.delBtn {
+  background: transparent;
+  color: var(--text2);
+  font-size: 20px;
+  border-radius: 6px;
+  padding: 0 4px;
+  transition: all 0.1s;
+  margin-left: auto;
+}
+
+.delBtn:hover { color: var(--red); background: rgba(231,76,60,0.1); }
+
+.empty {
+  text-align: center;
+  color: var(--text2);
+  padding: 40px;
+  font-size: 14px;
+}

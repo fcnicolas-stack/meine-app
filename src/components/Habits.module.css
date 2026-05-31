@@ -1,0 +1,179 @@
+.summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.summaryNum {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.summaryLabel {
+  color: var(--text2);
+  font-size: 14px;
+}
+
+.progressBar {
+  flex: 1;
+  min-width: 100px;
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.addRow {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.emojiPicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.emojiBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--surface2);
+  border: 1px solid transparent;
+  font-size: 18px;
+  line-height: 1;
+  transition: all 0.1s;
+}
+
+.emojiBtn:hover { border-color: var(--accent); }
+.emojiActive { border-color: var(--accent) !important; background: var(--bg) !important; }
+
+.inputRow {
+  display: flex;
+  gap: 8px;
+}
+
+.input {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input:focus { border-color: var(--accent); }
+
+.addBtn {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  transition: opacity 0.15s;
+}
+
+.addBtn:hover { opacity: 0.85; }
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  transition: all 0.2s;
+}
+
+.item.done {
+  border-color: var(--accent2);
+  opacity: 0.7;
+}
+
+.check {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: transparent;
+  color: var(--accent2);
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.done .check {
+  background: var(--accent2);
+  border-color: var(--accent2);
+  color: #fff;
+}
+
+.habitEmoji { font-size: 20px; }
+
+.habitName {
+  flex: 1;
+  font-size: 15px;
+}
+
+.done .habitName {
+  text-decoration: line-through;
+  color: var(--text2);
+}
+
+.streak {
+  font-size: 13px;
+  background: var(--surface2);
+  padding: 3px 8px;
+  border-radius: 20px;
+  color: var(--accent3);
+}
+
+.del {
+  background: transparent;
+  color: var(--text2);
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 4px;
+  border-radius: 6px;
+  transition: all 0.1s;
+}
+
+.del:hover { color: var(--red); background: rgba(231,76,60,0.1); }
+
+.empty {
+  text-align: center;
+  color: var(--text2);
+  padding: 40px;
+  font-size: 14px;
+}
